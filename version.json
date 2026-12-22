@@ -1,6 +1,6 @@
 {
   "version": "1.3.0",
-  "download_url": "https://github.com/hiyumsan/37058129/releases/download/v1.3.0/VELTIDE.exe",
+  "download_url": "https://github.com/hiyumsan/37058129/releases/download/1.3.0/VELTIDE.exe",
   "sha256": "EF00880653F66DFD00C6C5CBB421B8E165F4F26150009D6A6DB3DE0D4AED50CD",
   "notes": "거래 제어 기능 추가 및 전체 UI 개선"
 }
