@@ -1,6 +1,6 @@
 {
-  "version": "1.2.0",
-  "download_url": "https://github.com/hiyumsan/37058129/releases/download/v1.2.0/VELTIDE.exe",
-  "sha256": "E5C7D58E627F3DFC32EEB5EEB6C9A5FE560BCC0A6EAA35588C06DF8CE28FE02E",
+  "version": "1.2.1",
+  "download_url": "https://github.com/hiyumsan/37058129/releases/download/v1.2.1/VELTIDE.exe",
+  "sha256": "27ACEBA0B13D4D6DE481F49C301C748B0B564476B12579EDA33A4CF2A4BFB229",
   "notes": "· 슬롯 현황 창을 프로그램 창 크기에 맞춰 열기\n· 표의 열 폭과 거래 내역 높이 자동 맞춤\n· 팝업창 크기 기억\n· 매수정정·매도정정·설정 창 크기 조절 가능"
 }
