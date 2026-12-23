@@ -1,6 +1,6 @@
 {
-  "version": "1.5.0",
-  "download_url": "https://github.com/hiyumsan/37058129/releases/download/v1.5.0/VELTIDE.exe",
-  "sha256": "2FFD0B9C06170EBF46E1E8D010C15AFFFE6FF2F02678504B1274558262D4F37B",
-  "notes": "비밀번호로 API 키를 불러오는 기능 추가"
+  "version": "1.5.1",
+  "download_url": "https://github.com/hiyumsan/37058129/releases/download/v1.5.1/VELTIDE.exe",
+  "sha256": "78BCF786D3314BB92016BC3446F0D84BD80F763F6B1425F774458311A13C7CEE",
+  "notes": "[v1.5.1 업데이트 내용]\n\n■ 화면 사용이 편해졌습니다\n• 설정 창(설정·그리드·매수 정정·매도 정정)이 잘리지 않고 세로로 스크롤됩니다.\n• 메인 화면의 거래 내역을 마우스 휠로 스크롤할 수 있게 고쳤습니다.\n\n■ 디자인이 깔끔해졌습니다\n• 스크롤바가 얇고 둥글게 바뀌고, 사용하지 않을 때는 숨겨집니다.\n• 스크롤이 더 부드럽게 움직입니다.\n• 거래금액·순수익·체결 횟수·총자산 숫자에 올라가는 효과를 넣었습니다."
 }
