@@ -1,6 +1,6 @@
 {
-  "version": "1.4.0",
-  "download_url": "https://github.com/hiyumsan/37058129/releases/download/v1.4.0/VELTIDE.exe",
-  "sha256": "43EE2C99564571E22D214896187D701523C9D9D55A7875485F2E036DD9B9598F",
-  "notes": "빗썸 홈페이지 바로가기 추가 / 설정 화면 전량 매도 버튼 구분 / 상태 문구 표기 정리 / 사이드바 레이아웃 개선"
+  "version": "1.5.0",
+  "download_url": "https://github.com/hiyumsan/37058129/releases/download/v1.5.0/VELTIDE.exe",
+  "sha256": "2FFD0B9C06170EBF46E1E8D010C15AFFFE6FF2F02678504B1274558262D4F37B",
+  "notes": "비밀번호로 API 키를 불러오는 기능 추가"
 }
